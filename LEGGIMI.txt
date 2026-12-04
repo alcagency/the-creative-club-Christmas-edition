@@ -1,0 +1,68 @@
+THE CREATIVE CLUB · THE CHRISTMAS EDITION
+Sito pronto da pubblicare su GitHub + Vercel
+==========================================
+
+COSA C'È IN QUESTA CARTELLA
+
+  index.html       Home
+  chi-siamo.html   Chi siamo
+  evento.html      Evento + modulo di prenotazione (con i link Stripe di Bergamo e Milano)
+  termini.html     Termini e condizioni
+  privacy.html     Privacy
+  cookie.html      Cookie
+  images/          Tutte le foto, i ritagli e gli sfondi
+  vercel.json      Impostazioni per Vercel (indirizzi puliti: /evento invece di /evento.html)
+  LEGGIMI.txt      Questo file
+
+Non serve installare niente: è un sito statico, Vercel lo pubblica così com'è.
+
+Nota: aprendo i file con un doppio clic dal Mac le immagini non si vedono
+(usano indirizzi che funzionano solo online). Su Vercel si vede tutto.
+
+
+1) CARICARE I FILE SU GITHUB
+
+  1. Vai su github.com e accedi (o crea un account gratuito).
+  2. In alto a destra: "+"  →  "New repository".
+  3. Nome, per esempio: creative-club-christmas
+     Lascialo "Public" o "Private" come preferisci, poi "Create repository".
+  4. Nella pagina che si apre clicca il link "uploading an existing file".
+  5. Apri questa cartella nel Finder, seleziona TUTTO il contenuto
+     (i file .html, la cartella images, vercel.json) e trascinalo nella pagina di GitHub.
+     Importante: trascina il contenuto, non la cartella stessa,
+     così index.html resta "in cima".
+  6. In basso clicca "Commit changes" e aspetta che il caricamento finisca.
+
+
+2) PUBBLICARE CON VERCEL
+
+  1. Vai su vercel.com e accedi con "Continue with GitHub".
+  2. "Add New…"  →  "Project".
+  3. Trova il repository creative-club-christmas e clicca "Import".
+     (Se non lo vedi: "Adjust GitHub App Permissions" e dai accesso al repository.)
+  4. Framework Preset: "Other". Non cambiare altro.
+  5. Clicca "Deploy". Dopo circa un minuto il sito è online
+     con un indirizzo tipo creative-club-christmas.vercel.app
+
+
+3) (FACOLTATIVO) USARE UN TUO DOMINIO
+
+  Su Vercel: progetto  →  Settings  →  Domains  →  aggiungi il dominio
+  e segui le istruzioni per i record DNS dal pannello del tuo provider (es. Aruba).
+
+
+4) FARE MODIFICHE IN FUTURO
+
+  Su GitHub apri il file, clicca la matita (Edit), cambia e "Commit changes".
+  Vercel ripubblica il sito da solo in pochi secondi.
+  Per sostituire un'immagine: carica nella cartella images un file con lo stesso nome.
+
+
+5) PRENOTAZIONI E PAGAMENTI
+
+  - I link Stripe sono già inseriti in evento.html (cerca "STRIPE").
+  - Il contatore "Posti disponibili" per ora resta fisso a 15:
+    consigliato impostare su Stripe il limite di 15 pagamenti per ciascun link.
+  - Per salvare le prenotazioni in un Google Sheet e far scendere il contatore
+    serve uno script Google: quando è pronto si incolla il suo indirizzo
+    in evento.html, alla riga  var API = '';
